@@ -1,0 +1,1 @@
+function pedido(){const txt=encodeURIComponent("Olá! Quero fazer um pedido na Cozinha de Casa.");window.open("https://wa.me/5519982611778?text="+txt,"_blank");}
